@@ -1,0 +1,3 @@
+![Schema_PCB_2_Switch.png](https://dev.azure.com/csf-dfc/97ac6474-55fb-4685-b2f7-681d83eee47a/_apis/git/repositories/64d4f1d1-0a61-44dd-9752-ca3b58b34cd5/items?path=/Schema_PCB_commutateur.png&versionDescriptor%5BversionOptions%5D=0&versionDescriptor%5BversionType%5D=0&versionDescriptor%5Bversion%5D=main&resolveLfs=true&%24format=octetStream&api-version=5.0)
+
+Pins utilisé par le commutateur 3pins 5mm, pins pour la LED "GO" (objets du code instanciés et prêts sans erreur) verte et la LED "PWD" rouge (ESP32 sous tension). Pins pour le connecteur du commutateur (CON1) et le connecteur des LEDs.

@@ -1,0 +1,3 @@
+![Schema_Modules.png](https://dev.azure.com/csf-dfc/97ac6474-55fb-4685-b2f7-681d83eee47a/_apis/git/repositories/64d4f1d1-0a61-44dd-9752-ca3b58b34cd5/items?path=/Schema_module.png&versionDescriptor%5BversionOptions%5D=0&versionDescriptor%5BversionType%5D=0&versionDescriptor%5Bversion%5D=main&resolveLfs=true&%24format=octetStream&api-version=5.0)
+
+Schéma de connections et des pins pour les modules BME280, ADXL345, DS1307 et Shield SD. Résistance "pull-up" de 4.7KΩ pour les pins SCL et SDA.
